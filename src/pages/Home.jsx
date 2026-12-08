@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import Img, { asset } from '../components/Img.jsx';
 import Lacuna from '../components/Lacuna.jsx';
 import { projetos, SITE } from '../content/projetos.js';
-import { experiencia, formacao } from '../content/home.js';
+import { experiencia } from '../content/home.js';
 import './home.css';
 
 const L = (t) => (t.startsWith('[') ? <Lacuna>{t}</Lacuna> : t);
@@ -93,15 +93,6 @@ export default function Home() {
                 <div className="exp__periodo">{e.periodo}</div>
               </div>
             </li>
-          ))}
-        </ul>
-      </section>
-
-      <section id="formacao" className="home-bloco home-bloco--sem-topo">
-        <div className="home-titulo"><h2>Formação</h2></div>
-        <ul className="formacao">
-          {formacao.map((f) => (
-            <li key={f.curso}><div className="formacao__curso">{L(f.curso)}</div><div className="formacao__inst">{L(f.inst)}</div></li>
           ))}
         </ul>
       </section>

@@ -5,9 +5,3 @@ export const experiencia = [
   { empresa: 'G4 Educação', cargo: 'Diretor de Arte', desc: 'KVs e LPs de grandes lançamentos', periodo: '02/2022 — 01/2023', cor: '#5A5650', peso: 1 },
   { empresa: 'Freelance', cargo: 'Identidade visual e branding', desc: 'marcas para pequenos negócios', periodo: '2016 — hoje', cor: '#2A2A2A', peso: 6 },
 ];
-
-export const formacao = [
-  { curso: '[PREENCHER: graduação]', inst: 'Anhembi Morumbi' },
-  { curso: 'Espanhol', inst: 'CEL São Paulo · 2017' },
-  { curso: '[PREENCHER: curso livre]', inst: '[PREENCHER: instituição · ano]' },
-];
