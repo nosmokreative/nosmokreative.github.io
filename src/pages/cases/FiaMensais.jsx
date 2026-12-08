@@ -41,7 +41,7 @@ export default function FiaMensais() {
     <div className="pg case-fia-mensais">
       <CaseHeader />
       <section className="abertura">
-        <Abertura rotulo="Case 05 · Campanhas recorrentes" titulo="FIA Online"
+        <Abertura rotulo="Case 03 · Campanhas recorrentes" titulo="FIA Online"
           frase="Uma campanha nova todo mês, de setembro a junho. O desafio: manter ritmo e variedade sem perder a cara da marca.">
           <Ficha itens={[['Contexto', 'UOL EdTech'], ['Cliente', 'FIA Online'], ['Período', <>Set a jun · <Lacuna>[ANO]</Lacuna></>], ['Papel', 'Diretor de Arte Sênior']]} />
         </Abertura>

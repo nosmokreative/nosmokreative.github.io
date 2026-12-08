@@ -31,7 +31,7 @@ export default function Sabesp() {
       <section className="secao sab-ficha">
         <Ficha className="ficha--compacta" itens={[
           ['Formato', '24 slides'], ['Ocasião', <Lacuna>[PREENCHER: evento]</Lacuna>],
-          ['Ano', <Lacuna>[PREENCHER]</Lacuna>], ['Papel', 'Projeto independente'],
+          ['Ano', '2024'], ['Papel', 'Projeto independente'],
         ]} />
       </section>
 

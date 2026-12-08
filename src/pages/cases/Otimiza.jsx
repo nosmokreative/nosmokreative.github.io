@@ -21,7 +21,7 @@ export default function Otimiza() {
       <section className="oti-hero">
         <div className="abertura g2 alinha-centro">
           <div>
-            <Abertura rotulo="Case 02 · Lançamento de produto" titulo="Otimiza"
+            <Abertura rotulo="Case 01 · Lançamento de produto" titulo="Otimiza"
               frase="Um sistema com IA, nascido da dor do dono de farmácia. O lançamento foi tão grande que trouxe junto uma nova marca: a AM Farma virou Grupo Hiper Saúde." />
           </div>
           <div className="painel" role="img" aria-label="Ilustração do painel do Otimiza com indicadores e assistente de IA">
