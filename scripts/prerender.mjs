@@ -26,10 +26,8 @@ function head(meta) {
     `<meta property="og:site_name" content="Matheus Siqueira">`,
     `<meta property="og:title" content="${esc(meta.title)}">`,
     `<meta property="og:description" content="${esc(meta.description)}">`,
-    `<meta property="og:image" content="${abs(meta.og)}">`,
-    `<meta property="og:image:width" content="1200">`,
-    `<meta property="og:image:height" content="630">`,
-    `<meta name="twitter:card" content="summary_large_image">`,
+    // Sem og:image: a prévia do link mostra só título e descrição, sem miniatura (pedido do Matheus, 08/12).
+    `<meta name="twitter:card" content="summary">`,
   ];
   if (meta.path) {
     linhas.push(`<meta property="og:url" content="${abs(meta.path)}">`, `<link rel="canonical" href="${abs(meta.path)}">`);
