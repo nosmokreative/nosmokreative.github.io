@@ -3,17 +3,31 @@
   --fundo: #0E0E0E;
   --texto: #EDEAE3;
   --destaque: #FF6A2B;
+  --destaque-escuro: #B3420F; /* laranja sobre fundo claro (AA) */
+  /* Tokens unificados no V0 visual: 1 tom por papel. Os nomes antigos viram apelidos. */
   --texto-2: #B5B1AA;
-  --texto-2b: #A3A09A;
+  --texto-2b: var(--texto-2);
   --texto-3: #9A968F;
-  --texto-3b: #8A8781;
-  --texto-4: #6F6B65;
+  --texto-3b: var(--texto-3);
+  --texto-4: #85817A; /* era #6F6B65 (3,7:1, abaixo do AA) */
   --linha: #2A2A2A;
-  --linha-2: #222;
+  --linha-2: var(--linha);
   --linha-3: #333;
   --sup: #161616;
-  --sup-2: #1A1A1A;
+  --sup-2: var(--sup);
   --faixa-texto: #3A3A3A;
+
+  /* Movimento (curvas Emil Kowalski) */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --t-rapido: 160ms;
+  --t-medio: 240ms;
+  --t-entrada: 600ms;
+
+  /* Espaçamento entre seções: escala única */
+  --esp-s: clamp(48px, 6cqi, 64px);
+  --esp-m: clamp(64px, 8cqi, 88px);
+  --esp-l: clamp(80px, 10cqi, 112px);
 
   --f-sans: 'Inter', system-ui, sans-serif;
   --f-serif: 'Instrument Serif', Georgia, serif;
@@ -28,16 +42,20 @@
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--fundo); color: var(--texto); font-family: var(--f-sans); -webkit-font-smoothing: antialiased; }
 img { max-width: 100%; height: auto; }
-a { color: var(--texto); text-decoration: none; }
+a { color: var(--texto); text-decoration: none; transition: color var(--t-rapido) ease; }
 a:hover { color: var(--destaque); }
-:focus-visible { outline: 2px solid var(--destaque); outline-offset: 3px; }
+a, button { -webkit-tap-highlight-color: rgba(255, 106, 43, .15); touch-action: manipulation; }
+:focus-visible { outline: 2px solid var(--destaque); outline-offset: 3px; border-radius: 2px; }
+::selection { background: var(--destaque); color: var(--fundo); }
 h1, h2, h3, p, figure, dl, dd { margin: 0; }
+h1, h2, h3 { text-wrap: balance; }
+p, dd, figcaption, li { text-wrap: pretty; }
 button { font: inherit; }
 
 /* Wrapper de página: o breakpoint único (900px) é container query, como no canvas. */
 .pg { container-type: inline-size; container-name: pg; min-height: 100vh; overflow-x: clip; }
 
-.lacuna { background: rgba(255, 106, 43, .14); color: #FFB08C; border: 1px dashed rgba(255, 106, 43, .55); border-radius: 3px; padding: 0 .25em; font: inherit; }
+.lacuna { background: transparent; color: var(--texto-3); border: 1px dashed currentColor; border-radius: 2px; padding: 0 .3em; font: inherit; }
 
 /* ============ Tipos comuns ============ */
 .rotulo { font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--destaque); }
@@ -47,8 +65,11 @@ button { font: inherit; }
 .nota { margin-top: 12px; font-size: 12px; color: var(--texto-3b); }
 .ponto { color: var(--destaque); }
 .abrir { display: inline-block; margin-top: 14px; font-size: 14px; font-weight: 600; color: var(--destaque); }
-.botao { min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--texto); background: transparent; color: var(--texto); font: 500 14px var(--f-sans); cursor: pointer; }
+.botao { min-height: 44px; padding: 0 18px; border-radius: 4px; border: 1px solid var(--texto); background: transparent; color: var(--texto); font: 500 14px var(--f-sans); cursor: pointer; transition: border-color var(--t-rapido) ease, color var(--t-rapido) ease, transform var(--t-rapido) var(--ease-out); }
+.botao:active { transform: scale(.97); }
 .img-r { width: 100%; display: block; border-radius: 6px; }
+/* Imagem em baixa resolução: não amplia além de 1,5x o tamanho original (paliativo até exportar em alta na V1). */
+.img-baixa { max-width: min(100%, var(--nat)); margin-inline: auto; }
 
 /* Grades: 1 coluna no mobile, abrem no container ≥ 900px */
 .g2, .g3, .g4 { display: grid; grid-template-columns: 1fr; gap: 20px; }
@@ -62,27 +83,32 @@ button { font: inherit; }
 .corpo--18 { font-size: 18px; max-width: 760px; }
 
 /* ============ Case: partes comuns ============ */
-.case-header { max-width: var(--larg-case); margin: 0 auto; padding: var(--pad); display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; border-bottom: 1px solid var(--linha-2); }
+.case-header { position: sticky; top: 0; z-index: 10; max-width: var(--larg-case); margin: 0 auto; padding: 6px var(--pad); display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; background: var(--fundo); border-bottom: 1px solid var(--linha); box-shadow: 0 0 0 100vmax var(--fundo); clip-path: inset(0 -100vmax); }
+.case-header a { min-height: 44px; display: inline-flex; align-items: center; gap: .4em; }
 .case-header__nome { font-weight: 600; font-size: 15px; }
 .case-header__voltar { font-size: 14px; color: var(--texto-2b); }
-.abertura { max-width: var(--larg-case); margin: 0 auto; padding: 72px var(--pad) 48px; }
+.abertura { max-width: var(--larg-case); margin: 0 auto; padding: var(--esp-m) var(--pad) 48px; }
 .abertura__linha { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
 .case-h1 { margin-top: 20px; font-size: clamp(48px, 8cqi, 120px); line-height: .92; font-weight: 600; letter-spacing: -.045em; }
 .case-lead { margin-top: 24px; font-size: clamp(19px, 2.2cqi, 22px); line-height: 1.45; color: var(--texto-2b); max-width: 760px; }
 .ficha { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; border-top: 1px solid var(--linha-2); border-bottom: 1px solid var(--linha-2); padding: 24px 0; margin-top: 56px; }
 .ficha dt { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--texto-3b); }
-.ficha dd { font-size: 15px; margin-top: 8px; }
-.secao { max-width: var(--larg-case); margin: 0 auto; padding: 0 var(--pad) 88px; }
-.faixa { padding: 96px 0; margin-bottom: 88px; }
+.ficha dd { font-size: 15px; margin-top: 8px; font-variant-numeric: tabular-nums; }
+.secao { max-width: var(--larg-case); margin: 0 auto; padding: 0 var(--pad) var(--esp-m); }
+.faixa { padding: var(--esp-l) 0; margin-bottom: var(--esp-m); }
 .faixa > .secao { padding-bottom: 0; }
-.case-nav { max-width: var(--larg-case); margin: 0 auto; padding: 36px var(--pad) 48px; border-top: 1px solid var(--linha-2); display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; font-size: 15px; }
+.case-nav { max-width: var(--larg-case); margin: 0 auto; padding: 24px var(--pad) 32px; border-top: 1px solid var(--linha); display: flex; justify-content: space-between; gap: 8px 20px; flex-wrap: wrap; font-size: 15px; }
+.case-nav a { min-height: 44px; display: inline-flex; align-items: center; gap: .4em; }
 .case-nav__ant { color: var(--texto-2b); }
+.seta { display: inline-block; transition: transform var(--t-medio) var(--ease-out); }
+.big, .row__n, .row__ano, .exp__periodo, .home-titulo span { font-variant-numeric: tabular-nums; }
 .card { background: var(--sup); border-radius: 6px; padding: 28px; }
 .card--borda { background: transparent; border: 1px solid var(--linha); }
-.big { font-size: 48px; font-weight: 600; letter-spacing: -.03em; }
+.big { font-size: 48px; font-weight: 600; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
 .card p { margin-top: 10px; font-size: 15px; line-height: 1.5; color: var(--texto-2b); }
 figcaption { margin-top: 10px; font-size: 13px; color: var(--texto-3b); }
 
+.pg--rodape { min-height: 0; }
 .nao-encontrada { max-width: var(--larg-case); margin: 0 auto; padding: 120px var(--pad); }
 
 /* Moldura de navegador (embed Figma) */
@@ -101,6 +127,24 @@ figcaption { margin-top: 10px; font-size: 13px; color: var(--texto-3b); }
   .g4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .ficha { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
+
+/* ============ Rodapé (todas as páginas) ============ */
+.rodape { max-width: var(--larg-home); margin: 0 auto; padding: var(--esp-l) var(--pad) 32px; }
+.rodape__nome { font-size: clamp(44px, 10cqi, 150px); line-height: .86; font-weight: 700; letter-spacing: -.06em; padding-bottom: 28px; border-bottom: 1px solid var(--texto); }
+.rodape__in { display: flex; justify-content: space-between; align-items: center; gap: 8px 16px; flex-wrap: wrap; padding-top: 12px; font-size: 13px; color: var(--texto-3); }
+.rodape__links { display: flex; align-items: center; gap: 4px 24px; flex-wrap: wrap; }
+.rodape__links a { min-height: 44px; display: inline-flex; align-items: center; font-size: 15px; }
+
+/* ============ Movimento ============ */
+@media (hover: hover) and (pointer: fine) {
+  a:hover .seta { transform: translateX(4px); }
+  .case-nav__ant:hover .seta { transform: translateX(-4px); }
+}
+/* Entrada ao rolar (padrão Blur Fade do Magic UI, feito em CSS puro).
+   Só age depois que o JS marca o elemento; sem JS ou com movimento reduzido, tudo aparece normal. */
+[data-revelar='fora'] { opacity: 0; transform: translateY(16px); }
+[data-revelar='dentro'] { opacity: 1; transform: none; transition: opacity var(--t-entrada) var(--ease-out), transform var(--t-entrada) var(--ease-out); }
+@keyframes surgir { from { opacity: 0; transform: translateY(6px) scale(.99); } to { opacity: 1; transform: none; } }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }

@@ -1,5 +1,6 @@
 import { useParams } from 'react-router-dom';
 import NotFound from './NotFound.jsx';
+import Rodape from '../components/Rodape.jsx';
 import Suprahealth from './cases/Suprahealth.jsx';
 import Otimiza from './cases/Otimiza.jsx';
 import FiaRebrand from './cases/FiaRebrand.jsx';
@@ -20,5 +21,11 @@ const paginas = {
 export default function CasePage() {
   const { slug } = useParams();
   const Pagina = paginas[slug];
-  return Pagina ? <Pagina /> : <NotFound />;
+  if (!Pagina) return <NotFound />;
+  return (
+    <>
+      <Pagina />
+      <div className="pg pg--rodape"><Rodape /></div>
+    </>
+  );
 }

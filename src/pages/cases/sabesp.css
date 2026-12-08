@@ -1,6 +1,6 @@
 .case-sabesp .ficha--compacta { margin-top: 0; padding: 16px 0; border-top: 0; }
 .sab-ficha { padding-top: 20px; padding-bottom: 0; }
-.sab-hero { position: relative; overflow: hidden; background: #14CFFF; color: #fff; }
+.sab-hero { position: relative; overflow: hidden; background: #14CFFF; color: #06222B; }
 .mancha { position: absolute; }
 .m1 { left: -60px; bottom: -80px; width: min(300px, 45cqi); height: min(300px, 45cqi); background: #FFC20E; border-radius: 62% 38% 55% 45% / 55% 60% 40% 45%; }
 .m2 { left: 20px; bottom: -120px; width: min(220px, 32cqi); height: min(300px, 44cqi); background: #3BB54A; border-radius: 40% 60% 50% 50% / 60% 40% 60% 40%; opacity: .9; }
@@ -17,17 +17,17 @@
 .case-sabesp .faixa { margin: 80px 0 0; padding: 88px 0; }
 .case-sabesp .faixa .secao { padding-top: 0; }
 .case-sabesp .case-nav { margin-top: 88px; }
-.sab-ciano { color: #14CFFF; } .sab-azul { color: #0096D6; } .sab-escuro { color: #06222B; font-weight: 700; } .sab-branco { color: #fff; }
+.sab-ciano { color: #14CFFF; } .sab-azul { color: #0072A3; } .sab-escuro { color: #06222B; font-weight: 700; } .sab-branco { color: #fff; }
 .sab-claro { background: #F2FBFF; color: #06222B; }
 .sab-nums { gap: 16px; margin-top: 40px; }
 .sab-num { border-radius: 20px; padding: 28px; }
 .sab-num > div { font-family: var(--f-sora); font-size: 56px; font-weight: 700; letter-spacing: -.04em; }
 .sab-num p { margin-top: 6px; font-size: 16px; line-height: 1.45; font-weight: 500; }
-.sab-num--ciano { background: #14CFFF; color: #fff; }
+.sab-num--ciano { background: #14CFFF; color: #06222B; }
 .sab-num--branco { background: #fff; border: 2px solid #14CFFF; }
 .sab-num--branco > div { color: #0096D6; }
 .sab-num--amarelo { background: #FFC20E; }
-.sab-fonte { color: #3D6A78; }
+.nota.sab-fonte { color: #3D6A78; }
 .sab-ciano-bg { background: #14CFFF; color: #06222B; }
 .sab-slides { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 40px; }
 .sab-slides figure { background: #fff; border-radius: 20px; padding: 12px; }
@@ -35,5 +35,6 @@
 .sab-slides figcaption { padding: 14px 6px 4px; font-size: 15px; line-height: 1.45; color: #06222B; margin: 0; }
 .sab-princ { margin-top: 40px; gap: 16px; }
 .sab-princ > div { background: rgba(255,255,255,.2); border-radius: 16px; padding: 20px; }
-.sab-princ > div > div { font-family: var(--f-sora); font-weight: 700; font-size: 17px; color: #fff; }
+.sab-princ > div > div { font-family: var(--f-sora); font-weight: 700; font-size: 17px; color: #06222B; }
 .sab-princ p { margin-top: 8px; font-size: 15px; line-height: 1.5; }
+.sab-ciano-bg .sab-branco { color: #06222B; }

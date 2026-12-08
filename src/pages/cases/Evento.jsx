@@ -5,6 +5,7 @@ import { CaseHeader, Abertura, Ficha, CaseNav } from '../../components/CaseLayou
 import './evento.css';
 
 const VERM = '#E8382C';
+const VERM_TXT = '#F0584D'; // vermelho da campanha clareado para texto sobre fundo escuro (AA)
 // V1: colar aqui o link público de visualização do protótipo da LP no Figma.
 const FIGMA_LP_EVENTO = '';
 
@@ -32,13 +33,13 @@ export default function Evento() {
       </section>
 
       <section className="secao">
-        <p className="rotulo" style={{ color: VERM }}>Ponta a ponta</p>
+        <p className="rotulo" style={{ color: VERM_TXT }}>Ponta a ponta</p>
         <h2 className="h2">Da estratégia à aprovação</h2>
         <ul className="dono">{dono.map((d) => <li key={d}>{d}</li>)}</ul>
       </section>
 
       <section className="secao">
-        <p className="rotulo" style={{ color: VERM }}>A campanha</p>
+        <p className="rotulo" style={{ color: VERM_TXT }}>A campanha</p>
         <h2 className="h2">As fases do lançamento</h2>
         <p className="corpo">Cada fase tem uma função e um tom. Os stories mostram a virada: começam na dor do dono de farmácia e terminam na urgência.</p>
         <Img src="img/otimiza-evento-lps/stories.webp" alt="Sete stories da campanha do evento" className="img-r mt-40" />
@@ -53,7 +54,7 @@ export default function Evento() {
         <section className="secao">
           <div className="g2 alinha-centro">
             <div>
-              <p className="rotulo" style={{ color: VERM }}>Landing page do evento</p>
+              <p className="rotulo" style={{ color: VERM_TXT }}>Landing page do evento</p>
               <h2 className="h2">Inscrição na primeira dobra.</h2>
               <p className="corpo">Contagem regressiva, formulário à vista e, abaixo, o que o Otimiza entrega, para quem é o evento e depoimentos de donos de farmácia.</p>
               <p className="nota">Navegue pela página sem sair do case</p>
@@ -64,7 +65,7 @@ export default function Evento() {
       </div>
 
       <section className="secao">
-        <p className="rotulo" style={{ color: VERM }}>Depois do evento</p>
+        <p className="rotulo" style={{ color: VERM_TXT }}>Depois do evento</p>
         <h2 className="h2">Landing pages de afiliados e de vendas</h2>
         <div className="g2 mt-40 lps">
           {[['Afiliados', 'lp-afiliados', 'Landing page do programa de afiliados'], ['Vendas', 'lp-vendas', 'Landing page de vendas do Otimiza']].map(([t, f, alt]) => (
@@ -78,7 +79,7 @@ export default function Evento() {
       </section>
 
       <section className="secao">
-        <p className="rotulo" style={{ color: VERM }}>Resultado</p>
+        <p className="rotulo" style={{ color: VERM_TXT }}>Resultado</p>
         <p className="case-lead"><Lacuna>[PREENCHER: inscritos, presença ao vivo ou conversão, se houver fonte.]</Lacuna></p>
       </section>
 

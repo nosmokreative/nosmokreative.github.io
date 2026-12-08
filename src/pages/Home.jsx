@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import Img, { asset } from '../components/Img.jsx';
+import Img from '../components/Img.jsx';
+import Rodape from '../components/Rodape.jsx';
 import Lacuna from '../components/Lacuna.jsx';
-import { projetos, SITE } from '../content/projetos.js';
+import { projetos } from '../content/projetos.js';
 import { experiencia } from '../content/home.js';
 import './home.css';
 
@@ -48,7 +49,7 @@ export default function Home() {
                   <div className="thumb">
                     <Img src={p.capa} alt={p.alt} className="img-r" />
                     <p>{p.desc}</p>
-                    <Link to={`/projetos/${p.slug}/`} className="abrir">Abrir case →</Link>
+                    <Link to={`/projetos/${p.slug}/`} className="abrir">Abrir case <span className="seta" aria-hidden="true">→</span></Link>
                   </div>
                 )}
               </div>
@@ -56,10 +57,10 @@ export default function Home() {
           </div>
           <div className="prev">
             <div className="prev__img" style={{ background: atual.bg }}>
-              <Img src={atual.capa} alt={atual.alt} eager={sel === 0} />
+              <Img key={atual.slug} src={atual.capa} alt={atual.alt} eager={sel === 0} />
             </div>
-            <p className="prev__desc">{atual.desc}</p>
-            <Link to={`/projetos/${atual.slug}/`} className="abrir">Abrir case →</Link>
+            <p key={atual.slug} className="prev__desc">{atual.desc}</p>
+            <Link to={`/projetos/${atual.slug}/`} className="abrir">Abrir case <span className="seta" aria-hidden="true">→</span></Link>
           </div>
         </div>
       </section>
@@ -97,16 +98,7 @@ export default function Home() {
         </ul>
       </section>
 
-      <footer className="home-rodape">
-        <div className="home-rodape__in">
-        <span>© 2026 Matheus Siqueira</span>
-        <div>
-          {SITE.linkedin.startsWith('[') ? <Lacuna>LinkedIn</Lacuna> : <a href={SITE.linkedin}>LinkedIn</a>}
-          <a href={SITE.behance}>Behance</a>
-          <a href={asset(SITE.curriculo)}>Currículo (PDF)</a>
-        </div>
-        </div>
-      </footer>
+      <Rodape />
     </div>
   );
 }

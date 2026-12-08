@@ -5,7 +5,7 @@ export function CaseHeader() {
   return (
     <header className="case-header">
       <Link to="/" className="case-header__nome">Matheus Siqueira</Link>
-      <Link to="/#projetos" className="case-header__voltar">← Todos os projetos</Link>
+      <Link to="/#projetos" className="case-header__voltar case-nav__ant"><span className="seta" aria-hidden="true">←</span> Todos os projetos</Link>
     </header>
   );
 }
@@ -43,10 +43,10 @@ export function CaseNav({ slug }) {
   return (
     <nav className="case-nav" aria-label="Navegação entre cases">
       <Link to={indice === 0 ? '/' : `/projetos/${anterior.slug}/`} className="case-nav__ant">
-        ← {indice === 0 ? 'Todos os projetos' : anterior.titulo}
+        <span className="seta" aria-hidden="true">←</span> {indice === 0 ? 'Todos os projetos' : anterior.titulo}
       </Link>
       <Link to={`/projetos/${proximo.slug}/`}>
-        {ultimo ? 'Voltar ao primeiro' : 'Próximo'}: {proximo.titulo} →
+        {ultimo ? 'Voltar ao primeiro' : 'Próximo'}: {proximo.titulo} <span className="seta" aria-hidden="true">→</span>
       </Link>
     </nav>
   );

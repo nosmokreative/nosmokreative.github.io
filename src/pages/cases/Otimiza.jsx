@@ -91,7 +91,7 @@ export default function Otimiza() {
 
       <div className="faixa oti-resultado">
         <section className="secao">
-          <p className="rotulo" style={{ color: '#D6E4FB' }}>Resultado</p>
+          <p className="rotulo" style={{ color: '#FFFFFF' }}>Resultado</p>
           <div className="oti-num"><span className="oti-num__de">400</span><span className="oti-num__seta" aria-hidden="true">→</span><span>1.200+</span></div>
           <p className="oti-num__txt">farmácias usando o Otimiza no período em que conduzi a comunicação.</p>
         </section>
