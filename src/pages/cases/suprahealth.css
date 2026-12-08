@@ -1,0 +1,36 @@
+.ficha--sem-topo { border-top: 0; margin-top: 0; padding-top: 28px; }
+
+.cmp-tabela { margin-top: 56px; border: 1px solid var(--linha-2); border-radius: 8px; overflow: hidden; }
+.cmp { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--linha-2); font-size: 15px; line-height: 1.45; }
+.cmp > div { padding: 16px 20px; }
+.cmp > :first-child { grid-column: 1 / -1; padding-bottom: 0; }
+.cmp--hd { border-top: 0; background: var(--sup); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--texto-3b); }
+.cmp--hd > :first-child { display: none; }
+.cmp__k { font-weight: 600; }
+.cmp__a { color: var(--texto-2b); }
+
+.briefing { list-style: none; padding: 0; margin-top: 40px; }
+.briefing span { font-size: 13px; color: var(--texto-3b); }
+.briefing p { margin-top: 12px; font-size: 18px; line-height: 1.45; color: var(--texto); }
+
+.viewer { position: relative; aspect-ratio: 1/1; border-radius: 8px; display: flex; align-items: center; justify-content: center; overflow: hidden; transition: background .3s; }
+.viewer img { width: 118%; max-width: none; display: block; }
+.viewer__tag { position: absolute; left: 16px; bottom: 16px; font-size: 12px; background: rgba(0,0,0,.6); color: #fff; padding: 6px 10px; border-radius: 999px; }
+.viewer__opts { display: flex; gap: 10px; margin-top: 28px; flex-wrap: wrap; }
+
+.swatches { list-style: none; padding: 0; margin: 40px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; }
+.swatches li { border-radius: 6px; padding: 24px 20px; min-height: 110px; display: flex; flex-direction: column; justify-content: space-between; gap: 8px; }
+.swatch__nome { font-size: 19px; font-weight: 600; }
+.swatch__hex { font-size: 12px; opacity: .8; }
+
+.passo { border-top: 2px solid var(--destaque); padding-top: 20px; }
+.passo__n { font-size: 13px; color: var(--texto-3b); }
+.passo__t { font-size: 20px; font-weight: 600; margin-top: 8px; }
+.passo p { margin-top: 10px; font-size: 15px; line-height: 1.55; color: var(--texto-2b); }
+
+@container pg (min-width: 900px) {
+  .cmp { grid-template-columns: repeat(3, minmax(0,1fr)); }
+  .cmp > :first-child { grid-column: auto; padding-bottom: 16px; }
+  .cmp--hd > :first-child { display: block; }
+  .swatches { grid-template-columns: repeat(3, minmax(0,1fr)); }
+}

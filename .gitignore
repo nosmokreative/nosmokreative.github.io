@@ -1,0 +1,5 @@
+node_modules/
+dist/
+dist-ssr/
+originais/
+.DS_Store

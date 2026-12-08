@@ -1,0 +1,15 @@
+.ev-kv { border-radius: 10px; }
+.dono { list-style: none; padding: 0; margin: 32px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.dono li { padding: 12px 18px; border-radius: 999px; border: 1px solid var(--linha-3); font-size: 15px; }
+.fases { list-style: none; padding: 0; margin: 20px 0 0; gap: 8px; }
+.fases li { border-top: 3px solid; padding-top: 14px; }
+.fases__n { font-size: 13px; color: var(--texto-3b); }
+.fases__t { font-size: 17px; font-weight: 600; margin-top: 4px; }
+.fases p { margin-top: 6px; font-size: 14px; line-height: 1.5; color: var(--texto-2b); }
+.lps { gap: 24px; }
+.lp { background: var(--sup); border-radius: 6px; padding: 24px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+.lp__rolagem { width: 160px; height: 360px; overflow-y: auto; border-radius: 4px; flex: none; }
+.lp__rolagem img { width: 100%; display: block; }
+.lp__txt { flex: 1 1 200px; }
+.lp__txt h3 { font-size: 22px; font-weight: 600; }
+.lp__txt p { margin-top: 12px; font-size: 15px; line-height: 1.6; color: var(--texto-2b); }

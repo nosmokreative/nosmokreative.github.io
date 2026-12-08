@@ -1,0 +1,12 @@
+.selo { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; border: 1px solid #9BE15D; color: #9BE15D; padding: 4px 10px; border-radius: 999px; }
+.fia-verde { background: #0F2E24; }
+.fia-verde figcaption { color: #C9D8D1; font-size: 14px; }
+.fia-texto { font-size: 18px; line-height: 1.65; color: #C9D8D1; }
+.pal { list-style: none; padding: 0; margin: 32px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; }
+.pal li { border-radius: 6px; overflow: hidden; border: 1px solid var(--linha-2); }
+.pal__cor { height: 140px; }
+.pal__txt { padding: 14px 16px; background: var(--sup); display: flex; flex-direction: column; gap: 4px; font-size: 15px; }
+.pal__txt span { font-size: 13px; color: var(--texto-3b); }
+.fia-apps { display: flex; flex-direction: column; gap: 32px; margin-top: 40px; }
+.fia-apps .g2 { align-items: start; }
+@container pg (min-width: 900px) { .pal { grid-template-columns: repeat(5, minmax(0,1fr)); } }
