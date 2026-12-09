@@ -41,16 +41,16 @@ export default function FiaMensais() {
     <div className="pg case-fia-mensais">
       <CaseHeader />
       <section className="abertura">
-        <Abertura rotulo="Case 03 · Campanhas recorrentes" titulo="FIA Online"
-          frase="Uma campanha nova todo mês, de setembro a junho. O desafio: manter ritmo e variedade sem perder a cara da marca.">
-          <Ficha itens={[['Contexto', 'UOL EdTech'], ['Cliente', 'FIA Online'], ['Período', <>Set a jun · <Lacuna>[ANO]</Lacuna></>], ['Papel', 'Diretor de Arte Sênior']]} />
+        <Abertura rotulo="Case 02 · Campanhas de performance" titulo="FIA Online"
+          frase="Campanhas novas todo mês, de setembro a junho. O desafio: manter ritmo e variedade sem perder a cara da marca.">
+          <Ficha itens={[['Contexto', 'UOL EdTech'], ['Cliente', 'FIA Online'], ['Período', 'Set/2025 a jun/2026'], ['Papel', 'Diretor de Arte Sênior']]} />
         </Abertura>
       </section>
 
       <section className="secao">
         <div className="ritmo">
           <div className="ritmo__mid">
-            <div className="ritmo__conceito"><div className="ritmo__k">Todo mês</div><div className="ritmo__t">1 conceito</div><div className="ritmo__d">KV mestre da campanha</div></div>
+            <div className="ritmo__conceito"><div className="ritmo__k">Cada campanha</div><div className="ritmo__t">1 conceito</div><div className="ritmo__d">KV mestre da campanha</div></div>
             <div className="ritmo__seta" aria-hidden="true">→</div>
             <div className="ritmo__midias">
               <div style={{ borderTopColor: AZU }}><div className="ritmo__k">Meta Ads</div><div className="ritmo__v">4–5 dias</div><div className="ritmo__d">um criativo novo</div></div>
@@ -71,10 +71,11 @@ export default function FiaMensais() {
       <section className="secao">
         <p className="rotulo" style={{ color: AMA }}>O ritmo em números</p>
         <h2 className="h2">44 KVs mestres viraram dezenas de criativos em rotação.</h2>
+        <p className="corpo">No mesmo ritmo, somando FIA, FAAP e PUCRS, eram 4 a 5 campanhas por mês, com mais de R$ 3 milhões mensais em mídia e foco em CAC e CPL.</p>
         <div className="nums">
-          <div className="card"><div className="big">6–7</div><p>criativos novos por mês no Meta (30 dias ÷ 4–5)</p></div>
-          <div className="card"><div className="big">2</div><p>criativos novos por mês no Google (30 ÷ 15)</p></div>
-          <div className="card"><div className="big" style={{ color: AMA }}>72–81</div><p>trocas de criativo em 9 meses, nas duas mídias</p></div>
+          <div className="card"><div className="big">6–7</div><p>criativos novos por campanha, por mês, no Meta (30 dias ÷ 4–5)</p></div>
+          <div className="card"><div className="big">2</div><p>criativos novos por campanha, por mês, no Google (30 ÷ 15)</p></div>
+          <div className="card"><div className="big" style={{ color: AMA }}>72–81</div><p>trocas de criativo por linha de campanha em 9 meses, nas duas mídias</p></div>
           <div className="card"><div className="big">~2</div><p>criativos de rotação para cada KV mestre</p></div>
         </div>
         <p className="nota">Estimativa pelo ritmo mínimo de troca. Não conta formatos (feed, stories, display) de cada criativo. <Lacuna>[CONFERIR]</Lacuna></p>

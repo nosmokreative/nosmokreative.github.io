@@ -26,7 +26,7 @@ export default function Suprahealth() {
     <div className="pg case-supra">
       <CaseHeader />
       <section className="abertura">
-        <Abertura rotulo="Case 06 · Redesign de embalagem" titulo="SupraHealth"
+        <Abertura rotulo="Case 03 · Reposicionamento e embalagem" titulo="SupraHealth"
           frase="Uma linha de suplementos que se perdia na prateleira ganhou um sistema de cor e uma leitura que vende o benefício, não a fórmula." />
       </section>
 

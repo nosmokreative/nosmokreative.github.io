@@ -21,8 +21,8 @@ export default function Otimiza() {
       <section className="oti-hero">
         <div className="abertura g2 alinha-centro">
           <div>
-            <Abertura rotulo="Case 01 · Lançamento de produto" titulo="Otimiza"
-              frase="Um sistema com IA, nascido da dor do dono de farmácia. O lançamento foi tão grande que trouxe junto uma nova marca: a AM Farma virou Grupo Hiper Saúde." />
+            <Abertura rotulo="Case 01 · Produto digital" titulo="Otimiza"
+              frase="Um SaaS com IA para farmácias, nascido da dor do dono de loja. Desenhei telas, fluxos e páginas de captação, e o lançamento trouxe junto uma nova marca: a AM Farma virou Grupo Hiper Saúde." />
           </div>
           <div className="painel" role="img" aria-label="Ilustração do painel do Otimiza com indicadores e assistente de IA">
             <div className="painel__topo"><span className="painel__marca">Otimiza</span><span className="painel__pill">Farmácia Centro · hoje</span></div>
@@ -42,7 +42,7 @@ export default function Otimiza() {
       <section className="secao">
         <Ficha className="ficha--compacta" itens={[
           ['Contexto', 'Grupo Hiper Saúde'], ['Produto', 'SaaS B2B para farmácias'],
-          ['Ano', <Lacuna>[PREENCHER]</Lacuna>], ['Papel', 'Direção de arte e comunicação'],
+          ['Ano', '2023–2025'], ['Papel', 'Direção de arte e UX/UI · time de 5 designers'],
         ]} />
       </section>
 
@@ -92,12 +92,12 @@ export default function Otimiza() {
       <div className="faixa oti-resultado">
         <section className="secao">
           <p className="rotulo" style={{ color: '#FFFFFF' }}>Resultado</p>
-          <div className="oti-num"><span className="oti-num__de">400</span><span className="oti-num__seta" aria-hidden="true">→</span><span>1.200+</span></div>
+          <div className="oti-num"><span className="oti-num__de">400</span><span className="oti-num__seta" aria-hidden="true">→</span><span>1.200</span></div>
           <p className="oti-num__txt">farmácias usando o Otimiza no período em que conduzi a comunicação.</p>
         </section>
       </div>
 
-      <CaseNav slug="otimiza-relancamento" />
+      <CaseNav slug="otimiza" />
     </div>
   );
 }

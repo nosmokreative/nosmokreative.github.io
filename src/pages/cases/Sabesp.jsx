@@ -22,7 +22,7 @@ export default function Sabesp() {
         <div aria-hidden="true" className="mancha m1" /><div aria-hidden="true" className="mancha m2" />
         <div aria-hidden="true" className="mancha m3" /><div aria-hidden="true" className="mancha m4" />
         <div className="sab-hero__txt">
-          <p className="sab-rotulo">Case 04 · Apresentação institucional</p>
+          <p className="sab-rotulo">Case 06 · Apresentação institucional</p>
           <h1 className="sab-h1">Sabesp 50 anos</h1>
           <p className="sab-lead">Como contar, num palco, a resposta de uma empresa de saneamento a uma das maiores tragédias climáticas do país.</p>
         </div>

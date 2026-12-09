@@ -11,7 +11,7 @@ import Evento from './cases/Evento.jsx';
 // Cada case tem narrativa própria (D14): um componente por case, partes comuns em CaseLayout.
 const paginas = {
   suprahealth: Suprahealth,
-  'otimiza-relancamento': Otimiza,
+  'otimiza': Otimiza,
   'fia-proposta-rebrand': FiaRebrand,
   sabesp: Sabesp,
   'fia-campanhas-mensais': FiaMensais,

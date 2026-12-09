@@ -21,12 +21,12 @@ export default function Home() {
 
       <section id="top" className="home-abertura">
         <div className="home-dados">
-          <span>Diretor de Arte Sênior</span><span>São Paulo, BR</span><span>Direção de arte + growth</span><span>Desde 2016</span>
+          <span>Diretor de Arte Sênior</span><span>São Paulo, BR</span><span>Marca · Campanha · Produto digital</span><span>Desde 2016</span>
         </div>
         <h1 className="home-nome">Matheus<br />Siqueira<span className="ponto">.</span></h1>
         <div className="home-cols home-intro">
-          <p className="home-serif">Desenho peças <em>e o caminho</em> que elas percorrem.</p>
-          <p>Marca, campanha, landing page, e-mail e relatório. Trabalho no ponto onde direção de arte e marketing de performance se encontram.</p>
+          <p className="home-serif">Crio marcas, campanhas <em>e produtos digitais</em>, e meço o resultado.</p>
+          <p>Do KV ao protótipo no Figma: identidade, embalagem, campanha de performance, landing page e produto, sempre com número de mídia, conversão ou base.</p>
           <p>Hoje na UOL EdTech. Antes, Grupo Hiper Saúde e G4 Educação. Em paralelo, marcas para pequenos negócios no Brasil e fora.</p>
         </div>
       </section>
@@ -35,7 +35,7 @@ export default function Home() {
         <div className="home-titulo"><h2>Índice de projetos</h2><span>{String(projetos.length).padStart(2, '0')}</span></div>
         <div className="idx">
           <div>
-            <div className="row row--hd" aria-hidden="true"><span>Nº</span><span>Projeto</span><span>Tipo</span><span>Contexto</span><span>Ano</span></div>
+            <div className="row row--hd" aria-hidden="true"><span>Nº</span><span>Projeto</span><span>Pilar</span><span>Contexto</span><span>Ano</span></div>
             {projetos.map((p, i) => (
               <div key={p.slug} className="idx__item">
                 <button type="button" className="row" aria-expanded={i === sel} onClick={() => setSel(i)}>

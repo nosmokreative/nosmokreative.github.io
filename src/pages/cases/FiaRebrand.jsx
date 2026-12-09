@@ -14,7 +14,7 @@ export default function FiaRebrand() {
     <div className="pg case-fia-rebrand">
       <CaseHeader />
       <section className="abertura">
-        <Abertura rotulo="Case 02 · Identidade visual" selo={<span className="selo">Proposta</span>} titulo="FIA Online"
+        <Abertura rotulo="Case 05 · Identidade visual" selo={<span className="selo">Proposta</span>} titulo="FIA Online"
           frase="Uma proposta de nova identidade para a pós e o MBA online da FIA: mais sóbria, mais executiva e pronta para viver em tela.">
           <Ficha itens={[['Contexto', 'UOL EdTech'], ['Cliente', 'FIA Online'], ['Ano', <Lacuna>[PREENCHER]</Lacuna>], ['Papel', 'Direção de arte']]} />
         </Abertura>

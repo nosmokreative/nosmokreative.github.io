@@ -22,7 +22,7 @@ export default function Evento() {
     <div className="pg case-evento">
       <CaseHeader />
       <section className="abertura">
-        <Abertura rotulo="Case 05 · Lançamento por evento" titulo="Otimiza ao vivo"
+        <Abertura rotulo="Case 04 · Lançamento por evento" titulo="Otimiza ao vivo"
           frase="Um lançamento no modelo dos grandes lançamentos digitais: aquecer, gerar desejo, entregar ao vivo e abrir a venda. Da estratégia à última peça aprovada, passou por mim.">
           <Ficha itens={[['Contexto', 'Grupo Hiper Saúde'], ['Evento', '17/jun · 19h · YouTube'], ['Ano', '2024'], ['Papel', <>Direção de arte · <Lacuna>[Pleno ou Sênior]</Lacuna></>]]} />
         </Abertura>
